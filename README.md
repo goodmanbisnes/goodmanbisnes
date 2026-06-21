@@ -1,4 +1,4 @@
-🌐 Asesor de Posicionamiento & Arquitecto Digital
+🌐 Analista de negocios electrónicos 
 
 "Soy, porque somos" — Construyendo el puente entre el código de alto rendimiento y la conexión humana.
 
